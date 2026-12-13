@@ -1,6 +1,11 @@
 # Supergiros
 
-This package allows you to obtain the result of the lotteries managed by the SuperGiros Atlántico platform
+This package allows you to obtain the result of the lotteries managed by the SuperGiros Atlántico platform.
+
+> The source page changed from `https://supergirosatlantico.com.co/tabla-resultados/`
+> to `https://supergirosatlantico.com.co/apuestas/`. The package was updated
+> accordingly and keeps returning the same array structure, so existing
+> integrations do not need any change.
 
 ## Installation
 
@@ -10,7 +15,31 @@ This package allows you to obtain the result of the lotteries managed by the Sup
 
 ## Using this package
 
-```$loteria = (new Supergiros())->call('2022-05-13');```
+```php
+$resultados = (new Supergiros())->call('2022-05-13');
+```
+
+Optionally you can filter by lottery name (the same names listed on the site):
+
+```php
+$resultados = (new Supergiros())->call('2022-05-13', 'SAMAN');
+```
+
+Both calls return an array like this:
+
+```php
+[
+    [
+        'loteria' => 'SAMAN',
+        'fecha' => '2022-05-13',
+        'resultados' => '0587',
+        'serie' => '003',
+    ],
+    // ...
+]
+```
+
+If there are no results for the given date, an empty array is returned.
 
 ## Contributing
 
