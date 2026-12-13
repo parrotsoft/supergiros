@@ -9,7 +9,7 @@ This package allows you to obtain the result of the lotteries managed by the Sup
 
 ## Installation
 
-> Require PHP >= 7.1.3
+> Require PHP >= 8.3
 
 ``` composer require mlopez/supergiros```
 
@@ -55,7 +55,7 @@ contributions you make are greatly appreciated.
 ## Credits
 
 - [Miguel Lopez Ariza](https://github.com/parrotsoft)
-
+- [Diego Lozano](https://github.com/jferdi24)
 ## License
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
